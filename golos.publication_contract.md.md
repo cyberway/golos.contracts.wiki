@@ -41,9 +41,9 @@ void setrules(
     const funcparams&	mainfunc,
     const funcparams& 	curationfunc,
     const funcparams&	timepenalty,
-    int64_t 		    curatorsprop,
-    int64_t 		    maxtokenprop,
-    symbol 		        tokensymbol
+    int64_t 		curatorsprop,
+    int64_t 		maxtokenprop,
+    symbol 		tokensymbol
 );
 ```
 
@@ -62,13 +62,13 @@ void setrules(
 Экшен-операция `createmssg` имеет следующий вид:  
 ```cpp
 void createmssg(
-    name 		    account,
+    name 		account,
     std::string 	permlink,
-    name 		    parentacc,
+    name 		parentacc,
     std::string 	parentprmlnk,
     std::vector<structures::beneficiary> beneficiaries,
-    int64_t 	    tokenprop,
-    bool 		    vestpayment,
+    int64_t 	        tokenprop,
+    bool 		vestpayment,
     std::string 	headermssg,
     std::string 	bodymssg,
     std::string l	anguagemssg,
